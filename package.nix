@@ -2,11 +2,11 @@
 
 let
   pname = "stability-matrix";
-  version = "2.17.0";
+  version = "2.17.1";
 
   src = (fetchzip {
     url = "https://github.com/LykosAI/StabilityMatrix/releases/download/v${version}/StabilityMatrix-linux-x64.zip";
-    hash = "sha256-GR7+pJhROScP8RoggMU9Pk+2mI7j2t4LeIdVOHqScqg=";
+    hash = "sha256-LfCXoFz21csblyqzE60uavsbk76DnTJGR+77sHNRSf0=";
     stripRoot = false;
   }) + "/StabilityMatrix.AppImage";
 in
